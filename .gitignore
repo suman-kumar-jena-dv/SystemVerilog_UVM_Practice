@@ -1,0 +1,9 @@
+# Vim temporary files
+*.swp
+*.swo
+
+# Simulation logs
+*.log
+
+# Generated simulation directory
+work/
