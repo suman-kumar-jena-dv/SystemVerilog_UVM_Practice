@@ -1,6 +1,5 @@
 
 //factory override method by using set_type_override_by_type
-/*
 `include "uvm_macros.svh"
 import uvm_pkg::*;
 
@@ -61,10 +60,8 @@ module top;
 				build();
 	end
 endmodule
-*/
 
-******************************************************************************************
-
+********************************************************************************************************
 //considere a scernario where there is one transaction class which is write_xtn and from that class short_xtn and long_xtn are extended as child class
 //from the write_xtn. there are two agents, agent A and agent B, so that show that inside agent A short transaction will work an agent B long transaction will work,
 //demonostrate using set_inst_override_by_type
