@@ -1,6 +1,6 @@
 
 //generate patten 0,1,1,0,0,1,1,1,0,0,0,1,1,1,1..........................
-/*class pattern_gen;
+class pattern_gen;
 	rand int unsigned num_run;//to check what will be the size means till what value it will continue
 	rand bit run_val[];//to check what is the actual value will come
 	rand int unsigned run_len[];//to check the after what length the value will toggle
@@ -52,10 +52,9 @@ module tb;
 		else
 			$error("randomization failed");
 	end
-endmodule*/
+endmodule
 
-//************************************************************************************
-
+//*****************************************************************************************************
 //generate pattern 0,1,1,2,2,2,3,3,3,3,4,4,4,4,4,...............
 class pattern_gen;
 	rand int unsigned num_run;//upto what value this sequence will continue
