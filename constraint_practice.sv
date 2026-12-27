@@ -1,5 +1,5 @@
 //generate unique elements using unique constructor
-/*class example;
+class example;
 	rand bit [7:0]da[];
 
 	constraint size{da.size()==10;}
@@ -11,9 +11,8 @@
 
 	constraint val{unique{da};}
 endclass
-*/
+****************************************************************************
 //without using unique construct
-/*
 class example;
 	rand bit [7:0]da[];
 	constraint c1{da.size()==10;}
@@ -37,9 +36,8 @@ module test;
 			$display("array=%0p",e.da);
 	end
 endmodule
-*/
-/*
-//array value should be in ascending order and descending order
+*******************************************************************************
+//Half of the array elements should be in ascending order and another half of the array elements should be in descending order
 class example;
 	rand bit [7:0]da[];
 
@@ -65,8 +63,7 @@ module test;
 			$display("array=%0p",e.da);
 	end
 endmodule
-*/
-/*
+***********************************************************************
 //generate the numbers which are are power of 2
 class example;
 	randc bit unsigned [4:0]a;
@@ -85,9 +82,8 @@ module test;
 		end
 	end
 endmodule
-*/
+*********************************************************************
 //generate the power of 3 values
-/*
 class example;
 	randc bit unsigned [7:0]a;
 	bit valid;
@@ -97,7 +93,6 @@ class example;
 			return 0;
 		while(num%3==0)
 			num=num/3;
-			
 			return (num==1);
 	endfunction
 
@@ -121,8 +116,8 @@ module test;
 				end
 		end
 endmodule
-*/
-/*
+
+*****************************************************************
 //generate a matrix in which even values in even indices and odd values in odd indices
 class example;
 	rand bit [7:0]a[4][4];
@@ -155,7 +150,7 @@ module test;
 		end
 	end
 endmodule
-*/
+***************************************************************************
 //write a constraint for generating prime numbers
 class example;
 	randc bit [7:0]a;
