@@ -1,7 +1,7 @@
 //write a assertion to check whether a clk is working at 50% duty cycle or not
-/*module check_50_dc;
+module check_50_dc;
 	bit clk;//this is for generating normal clock
-	real clock_period=10;//this is for checking the output clock period
+	real clock_period=10.0;//this is for checking the output clock period
 
 	property check_clock(real clock_period);
 		realtime t1,t2,t3;
@@ -19,11 +19,11 @@
 		forever #5 clk=~clk;
 	end
 
-	initial #200 $finish;
-
+	initial 
+		#200 $finish;
 endmodule
-*/
 
+************************************************************************************************
 //write a assertion whether a clock is working at 75% duty cycle
 `timescale 1ns/1ps //here we have to take timesclae bacause, Floating point calculations can introduce small precision differences
 module check_75_dc;
@@ -51,5 +51,4 @@ module check_75_dc;
 
 	initial 
 		#200 $finish;
-
 endmodule
