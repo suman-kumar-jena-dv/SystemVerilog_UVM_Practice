@@ -1,5 +1,5 @@
 //constraints for generating the array elements for fixed number of time
-/*class example;
+class example;
 	rand int da[];
 	
 	constraint c1{da.size()==20;}
@@ -9,12 +9,10 @@
 	constraint c3{da.sum with (int'(item==5))==5;
 			da.sum with (int'(item==10))==10;
 			da.sum with (int'(item==2))==5;}
-
 endclass
-*/
-
+****************************************************************
 //constraint for getting the sum of a array elements
-/*class example;
+class example;
 	rand bit [9:0][7:0]pa;
 
 	function int get_sum();
@@ -27,10 +25,8 @@ endclass
 
 	constraint c1{get_sum()==100;}
 endclass
-*/
-
+***********************************************************
 //calculate the factorial of a number
-/*
 class example;
 	rand int fact[];
 
@@ -41,13 +37,10 @@ class example;
 				if(i>0)
 				fact[i]==fact[i-1]*i;
 			}
-
 		}
 endclass
-*/
-
+********************************************************************
 //generate palindrome number
-/*
 class example;
 	rand int pa[];
 	constraint c1{pa.size()==9;}
@@ -55,10 +48,10 @@ class example;
 			pa[i] inside {[0:9]};}
 	constraint c3{foreach(pa[i])
 		pa[i]==pa[8-i];}
-
 endclass
-*/
-/*
+
+**********************************************************************
+//write a constraint to generate the array elements so that half of the elements in ascending order and half of the elements in descending order
 class example;
 	rand bit [3:0]da[];
 	constraint c1{da.size()==10;}
@@ -72,8 +65,8 @@ class example;
 		}
 
 endclass
-*/
-/*
+************************************************************************		
+//numbers in even positions are divisible by 3 and number in odd positions are divisible by 7
 class example;
 	randc bit [4:0]da[];
 	constraint c1{da.size()==20;}
@@ -85,10 +78,9 @@ class example;
 				da[i]%7==0;}
 		}
 endclass
-*/
 
+***************************************************************************
 //check a given array elements are in fibonacci series or not
-/*
 class example;
 	rand int unsigned da[];
 	constraint c1{da.size()==10;}
@@ -111,12 +103,11 @@ module test;
 		else
 			$display("given array is not in fibonacci series");
 	end
-
 endmodule
-*/
 
+****************************************************************************
 //check a array elements are in palindrome or not
-/*class example;
+class example;
 	rand int unsigned da[];
 	constraint c1{da.size()==6;}
 	constraint c2{	
@@ -137,8 +128,9 @@ module test;
 		else
 			$display("array values are not in palindrome number");
 	end
-endmodule*/
+endmodule
 
+****************************************************************************
 //generate a array and randomize its elemets and check which elements are greater than 30 by using array locator method
 class example;
 	rand bit [5:0]da[];
