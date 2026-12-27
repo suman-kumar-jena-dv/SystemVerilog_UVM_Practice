@@ -123,9 +123,9 @@ module top;
 		run_test("test");
 	end
 endmodule
+//***************************************************************************************************************************
 
 //connection between two producer and consumer when inside producer and consumer multiple number of components are present
-/*
 `include "uvm_macros.svh"
 import uvm_pkg::*;
 
@@ -335,7 +335,6 @@ module top;
 		run_test("base_test");
 	end
 endmodule
-*/
 
 
 
